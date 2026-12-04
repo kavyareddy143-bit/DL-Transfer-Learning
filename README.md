@@ -8,7 +8,8 @@ Include the problem statement and Dataset
 
 
 ## Neural Network Model
-Include the neural network model diagram.
+<img width="1092" height="787" alt="image" src="https://github.com/user-attachments/assets/555bd731-5a89-4abe-bd0b-4fe0282b500a" />
+
 
 ## DESIGN STEPS
 ### STEP 1: Load and Preprocess Data
