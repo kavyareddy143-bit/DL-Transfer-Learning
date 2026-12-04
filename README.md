@@ -244,10 +244,12 @@ predict_image(model, image_index=25, dataset=test_dataset)
 ```
 
 ### OUTPUT
+<img width="385" height="631" alt="image" src="https://github.com/user-attachments/assets/7e81146d-faa3-4013-a955-9567000b5299" />
+<img width="337" height="645" alt="image" src="https://github.com/user-attachments/assets/c824b1d4-7af4-49ab-bc71-71ce4a0cb38b" />
 
 ## Training Loss, Validation Loss Vs Iteration Plot
 
-<img width="570" height="460" alt="image" src="https://github.com/user-attachments/assets/e2d24d71-bfc6-455e-b76c-c1ba95ac9acc" />
+<img width="482" height="482" alt="image" src="https://github.com/user-attachments/assets/72f3a876-4736-49cc-92d7-e2f13b73520e" />
 
 
 ## Confusion Matrix
@@ -260,6 +262,7 @@ predict_image(model, image_index=25, dataset=test_dataset)
 
 ### New Sample Data Prediction
 <img width="937" height="252" alt="image" src="https://github.com/user-attachments/assets/a46822ce-25e3-47c3-b5dd-ae92537acbc9" />
+<img width="167" height="42" alt="image" src="https://github.com/user-attachments/assets/14a2c902-2d7a-4153-be9c-26f3b58040f9" />
 
 ## RESULT
 Include your result here
